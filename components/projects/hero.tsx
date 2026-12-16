@@ -21,7 +21,7 @@ export default function Hero() {
         </button>
 
         <button
-          className="btn btn-primary w-44 cursor-pointer"
+          className="btn btn-primary w-42 cursor-pointer"
           data-open-modal="pageModal"
         >
           + <span>New project</span>

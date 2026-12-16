@@ -1,7 +1,7 @@
 import Metrics from "@/components/tasks/metrics";
 import Hero from "@/components/tasks/hero";
-import Directory from "@/components/tasks/directory";
-import Progress from "@/components/tasks/progress";
+import Board from "@/components/tasks/board";
+import Breakdown from "@/components/tasks/breakdown";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -15,9 +15,9 @@ export default function TasksPage() {
 
       <Metrics />
 
-      <Directory />
+      <Board />
 
-      <Progress />
+      <Breakdown />
     </div>
   );
 }
