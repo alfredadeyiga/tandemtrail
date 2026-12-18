@@ -31,7 +31,7 @@ export default function Profile() {
         </div>
         <div className="sm:col-span-2">
           <label className="label">About</label>
-          <textarea className="field !h-24 !p-3">
+          <textarea className="field min-h-24 !p-3">
             Leading projects and building thoughtful digital experiences.
           </textarea>
         </div>

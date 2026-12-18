@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Directory() {
   return (
     <div className="panel mt-6">
@@ -38,9 +40,9 @@ export default function Directory() {
           <tbody id="pageRows">
             <tr data-searchable>
               <td>
-                <a href="project-luma.html" className="font-semibold text-teal">
+                <Link href="/projects/project-luma" className="font-semibold text-teal">
                   Luma brand refresh ↗
-                </a>
+                </Link>
               </td>
               <td>Luma Foods</td>
               <td>Brand identity</td>
@@ -52,12 +54,12 @@ export default function Directory() {
             </tr>
             <tr data-searchable>
               <td>
-                <a
-                  href="project-meridian.html"
+                <Link
+                  href="/projects/project-meridian"
                   className="font-semibold text-teal"
                 >
                   Meridian website ↗
-                </a>
+                </Link>
               </td>
               <td>Meridian Co.</td>
               <td>Web development</td>

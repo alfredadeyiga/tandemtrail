@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Urgent() {
   return (
     <aside className="panel p-5">
@@ -9,34 +11,34 @@ export default function Urgent() {
           <p className="mt-1 text-xs muted">
             Luma Foods · ₦480,000 · 4 days late
           </p>
-          <a
-            href="invoices.html"
+          <Link
+            href="/invoices"
             className="mt-2 inline-block text-xs font-semibold text-teal"
           >
             Review invoice ↗
-          </a>
+          </Link>
         </div>
         <div>
           <p className="font-semibold">Client feedback is pending</p>
           <p className="mt-1 text-xs muted">
             Meridian website · Homepage concept
           </p>
-          <a
-            href="project-meridian.html"
+          <Link
+            href="/projects/projects/project-meridian"
             className="mt-2 inline-block text-xs font-semibold text-teal"
           >
             View project ↗
-          </a>
+          </Link>
         </div>
         <div>
           <p className="font-semibold">3 receipts need approval</p>
           <p className="mt-1 text-xs muted">Atlas campaign · Expenses</p>
-          <a
-            href="projects.html"
+          <Link
+            href="/projects"
             className="mt-2 inline-block text-xs font-semibold text-teal"
           >
             Review work ↗
-          </a>
+          </Link>
         </div>
       </div>
     </aside>

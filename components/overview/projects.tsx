@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Projects() {
   return (
     <section className="panel">
@@ -8,9 +10,9 @@ export default function Projects() {
             A quick read on active client work.
           </p>
         </div>
-        <a className="text-sm font-semibold text-teal" href="projects.html">
+        <Link className="text-sm font-semibold text-teal" href="/projects">
           All projects ↗
-        </a>
+        </Link>
       </div>
 
       <div className="table-wrap">
@@ -27,9 +29,9 @@ export default function Projects() {
           <tbody id="pageRows">
             <tr data-searchable>
               <td>
-                <a className="font-semibold text-ink" href="project-luma.html">
+                <Link className="font-semibold" href="/projects/project-luma">
                   Luma brand refresh ↗
-                </a>
+                </Link>
               </td>
               <td>Luma Foods</td>
               <td>
@@ -45,9 +47,9 @@ export default function Projects() {
 
             <tr data-searchable>
               <td>
-                <a className="font-semibold" href="project-meridian.html">
+                <Link className="font-semibold" href="/projects/project-meridian">
                   Meridian website ↗
-                </a>
+                </Link>
               </td>
               <td>Meridian Co.</td>
               <td>

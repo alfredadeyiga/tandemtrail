@@ -11,11 +11,14 @@ type NavLinkProps = {
 export default function NavLink({ href, children }: NavLinkProps) {
   const pathname = usePathname();
 
+  const isActive =
+    pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+
   return (
     <Link
       href={href}
       className="nav-link"
-      aria-current={pathname === href ? "page" : undefined}
+      aria-current={isActive ? "page" : undefined}
     >
       {children}
     </Link>

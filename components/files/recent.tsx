@@ -52,13 +52,8 @@ export default function Recent() {
             Latest files shared across your workspace.
           </p>
         </div>
-
-        <button className="btn btn-primary w-42 cursor-pointer" type="button">
-          ↑ <span>Upload file</span>
-        </button>
       </div>
 
-      {/* Files table */}
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>

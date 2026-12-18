@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Upcoming() {
   return (
     <section className="panel p-5">
@@ -6,9 +8,9 @@ export default function Upcoming() {
           <h2 className="font-display text-2xl">Coming up</h2>
           <p className="mt-1 text-sm muted">Dates worth keeping in view.</p>
         </div>
-        <a href="calendar.html" className="text-sm font-semibold text-teal">
+        <Link href="/calendar" className="text-sm font-semibold text-teal">
           Open calendar ↗
-        </a>
+        </Link>
       </div>
 
       <div className="mt-5 space-y-4">

@@ -63,10 +63,6 @@ export default function Directory() {
           <h2 className="font-display text-2xl">People directory</h2>
           <p className="mt-1 text-sm muted">Members of Northstar Studio.</p>
         </div>
-
-        <button className="btn btn-primary w-42 cursor-pointer">
-          + <span>Invite member</span>
-        </button>
       </div>
 
       <div
