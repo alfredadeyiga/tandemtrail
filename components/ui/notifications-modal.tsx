@@ -41,9 +41,12 @@ export default function NotificationModal({ onClose }: NotificationProps) {
   ];
 
   return (
-    <div className="fixed inset-0 z-50" onClick={onClose}>
+    <div
+      className="fixed inset-0 z-50 flex justify-center md:justify-none"
+      onClick={onClose}
+    >
       <div
-        className="absolute top-18 right-40 w-full max-h-[550px] max-w-md overflow-y-auto no-scrollbar rounded-2xl bg-white shadow-soft"
+        className="absolute top-18 md:right-18 w-full max-h-[550px] max-w-md overflow-y-auto no-scrollbar rounded-2xl bg-white shadow-soft"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center justify-between border-b border-tealSoft px-5 py-4">

@@ -3,7 +3,7 @@ import NavLink from "../ui/nav-link";
 
 export default function Sidebar() {
   return (
-    <aside className="inset-0 z-40 flex w-[248px] flex-col border-r border-line bg-white px-4 py-5 transition-transform duration-200 max-h-screen sticky lg:translate-x-0 overflow-y-scroll no-scrollbar">
+    <aside className="inset-0 z-40 flex w-[248px] flex-col border-r border-line bg-white px-4 py-5 max-h-screen sticky overflow-y-scroll no-scrollbar hidden lg:block">
       <Link href="/" className="mb-8 flex items-center gap-3 px-2">
         <span className="grid h-9 w-9 place-items-center text-xl rounded-xl bg-ink text-white">
           ▦

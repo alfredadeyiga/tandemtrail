@@ -4,11 +4,15 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import QuickAddModal from "../ui/quick-add-modal";
 import NotificationsModal from "../ui/notifications-modal";
+import Link from "next/link";
+import Navigation from "../ui/navigation";
 
 export default function Header() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
+
+  const [isNavigationOpen, setIsNavigationOpen] = useState(false);
 
   const pathname = usePathname();
 
@@ -28,11 +32,12 @@ export default function Header() {
 
   return (
     <>
-      <header className="relative sticky top-0 z-20 flex gap-5 h-[68px] items-center justify-between border-b border-line bg-white/95 px-4 backdrop-blur sm:px-7 lg:px-9">
+      <header className="sticky top-0 z-20 flex gap-5 h-[68px] items-center justify-between border-b border-line bg-white/95 px-4 backdrop-blur sm:px-7 lg:px-9">
         <div className="flex items-center gap-3">
           <button
             className="grid h-10 w-10 place-items-center rounded-lg lg:hidden"
             aria-label="Open navigation"
+            onClick={() => setIsNavigationOpen(true)}
           >
             ☰
           </button>
@@ -42,18 +47,21 @@ export default function Header() {
             <span className="muted">/</span>
             <span className="font-medium">{title}</span>
           </div>
-          <span className="font-display text-xl sm:hidden">tandemtrail.</span>
+
+          <Link href="/" className="font-display text-xl sm:hidden">
+            tandemtrail.
+          </Link>
         </div>
 
-        <div className="flex items-center gap-3">
-          <input
+        <div className="flex items-center gap-6">
+          {/* <input
             className="field hidden md:block md:w-56"
             placeholder="Search this page…"
             data-filter-input="#pageRows"
-          />
+          /> */}
 
           <button
-            className="relative grid h-10 w-16 cursor-pointer place-items-center rounded-lg text-muted hover:bg-canvas"
+            className="relative grid h-10 w-10 cursor-pointer place-items-center rounded-lg text-muted hover:bg-canvas"
             aria-label="Notifications"
             data-toast="You are all caught up"
             onClick={() => setIsNotificationsOpen(true)}
@@ -65,10 +73,10 @@ export default function Header() {
           </button>
 
           <button
-            className="btn btn-primary cursor-pointer w-52"
+            className="btn btn-primary cursor-pointer w-42"
             onClick={() => setIsModalOpen(true)}
           >
-            + <span className="hidden sm:inline">Quick add</span>
+            + <span className="inline">Quick add</span>
           </button>
         </div>
       </header>
@@ -77,6 +85,13 @@ export default function Header() {
 
       {isNotificationsOpen && (
         <NotificationsModal onClose={() => setIsNotificationsOpen(false)} />
+      )}
+
+      {isNavigationOpen && (
+        <Navigation
+          isOpen={isNotificationsOpen}
+          action={() => setIsNavigationOpen(false)}
+        />
       )}
     </>
   );

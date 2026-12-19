@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Projects() {
   return (
-    <section className="panel">
+    <section className="panel overflow-hidden">
       <div className="flex items-center justify-between p-5">
         <div>
           <h2 className="font-display text-2xl">Projects in motion</h2>
@@ -47,7 +47,10 @@ export default function Projects() {
 
             <tr data-searchable>
               <td>
-                <Link className="font-semibold" href="/projects/project-meridian">
+                <Link
+                  className="font-semibold"
+                  href="/projects/project-meridian"
+                >
                   Meridian website ↗
                 </Link>
               </td>
